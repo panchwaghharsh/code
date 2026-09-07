@@ -152,6 +152,8 @@ public class Calculator {
                 } else if (op == 'R' || op == 'r') {
                     System.out.println("Rounded off " + a + " = " + (Math.round(a)));
                     System.out.println("Cuberoot of " + b + " = " + (Math.round(b)));
+                } else {
+                    System.out.println("Syntax error");
                 }
 
             } else {

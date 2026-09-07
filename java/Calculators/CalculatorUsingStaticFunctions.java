@@ -1,14 +1,15 @@
-package Calculators;
+
 import java.util.*;
+
 public class CalculatorUsingStaticFunctions {
     public static void main(String[] args) {
         Scanner in = new Scanner(System.in);
-        
-        System.out.println("Enter trignometery for Trignometric calculation . Or for simple calculation enter calculator");
+
+        System.out
+                .println("Enter Tri for Trignometry or Cal for Calculation");
         String check = in.next();
 
-        if (check.equalsIgnoreCase("Trignometery"))
-        {
+        if (check.equalsIgnoreCase("Tri")) {
             System.out.println("Enter which trignometerical value you need(sin, cos, tan, cot, sec, cosec):");
             String t = in.next();
 
@@ -17,124 +18,149 @@ public class CalculatorUsingStaticFunctions {
             System.out.println("Enter angle or θ for Trignometerical value");
             int a = in.nextInt();
 
-            
+            trignometery(t, a);
+        } else if (check.equalsIgnoreCase("Cal")) {
+            System.out.println("Enter a number with decimal or without it;");
+            double a2 = in.nextDouble();
+
+            System.out.println("");
+
+            System.out.println(
+                    "Enter a operator (+ , - , * , / , % , ^ , S for Squareroot , C for Cuberoot , R for Round off)");
+            char op = in.next().charAt(0);
+
+            System.out.println("");
+
+            System.out.println("Enter a number with decimal or without it;");
+            double b2 = in.nextDouble();
+
+            System.out.println("");
+
+            calculation(a2, op, b2);
+        } else {
+            System.out.println("INVALID OUTPUT:You can enter only trignometery or calculation");
         }
     }
 
-    public static void  trignometery(String t , int a)
-    {
-        
+    public static void trignometery(String t, int a) {
+
         if (t.equalsIgnoreCase("sin")) {
-                    if (a == 0) {
-                        System.out.println("The value of sin 0 = 0");
-                    } else if (a == 30) {
-                        System.out.println("The value of sin 30 = 1/2");
-                    } else if (a == 45) {
-                        System.out.println("The value of sin 45 = 1/√2");
-                    } else if (a == 60) {
-                        System.out.println("The value of sin 60 = √3/2");
-                    } else if (a == 90) {
-                        System.out.println("The value of sin 90 = 1");
-                    } else {
-                        System.out.println("Angle not suported");
-                    }
+            if (a == 0) {
+                System.out.println("The value of sin 0 = 0");
+            } else if (a == 30) {
+                System.out.println("The value of sin 30 = 1/2");
+            } else if (a == 45) {
+                System.out.println("The value of sin 45 = 1/√2");
+            } else if (a == 60) {
+                System.out.println("The value of sin 60 = √3/2");
+            } else if (a == 90) {
+                System.out.println("The value of sin 90 = 1");
+            } else {
+                System.out.println("Angle not suported");
+            }
 
-                } else if (t.equalsIgnoreCase("cos")) {
-                    if (a == 0) {
-                        System.out.println("The value of cos 0 = 1");
-                    } else if (a == 30) {
-                        System.out.println("The value of sin 30 = √3/2");
-                    } else if (a == 45) {
-                        System.out.println("The value of sin 30 = 1/√2");
-                    } else if (a == 60) {
-                        System.out.println("The value of sin 30 = 1/2");
-                    } else if (a == 90) {
-                        System.out.println("The value of sin 30 = 0");
-                    } else {
-                        System.out.println("Angle not suported");
-                    }
-                } else if (t.equalsIgnoreCase("tan")) {
-                    if (a == 0) {
-                        System.out.println("The value of tan 0 = 0");
-                    } else if (a == 30) {
-                        System.out.println("The value of tan 30 = 1/√3");
-                    } else if (a == 45) {
-                        System.out.println("The value of tan 30 = 1");
-                    } else if (a == 60) {
-                        System.out.println("The value of tan 30 = √3");
-                    } else if (a == 90) {
-                        System.out.println("The value of tan 30 = " + (1 / 0));
-                    } else {
-                        System.out.println("Angle not suported");
-                    }
+        } else if (t.equalsIgnoreCase("cos")) {
+            if (a == 0) {
+                System.out.println("The value of cos 0 = 1");
+            } else if (a == 30) {
+                System.out.println("The value of cos 30 = √3/2");
+            } else if (a == 45) {
+                System.out.println("The value of cos 45 = 1/√2");
+            } else if (a == 60) {
+                System.out.println("The value of cos 60 = 1/2");
+            } else if (a == 90) {
+                System.out.println("The value of cos 90 = 0");
+            } else {
+                System.out.println("Angle not suported");
+            }
+        } else if (t.equalsIgnoreCase("sec")) {
+            if (a == 0) {
+                System.out.println("The value of sec 0 = 1");
+            } else if (a == 30) {
+                System.out.println("The value of sec 30 = 2/√3");
+            } else if (a == 45) {
+                System.out.println("The value of sec 45 = √2");
+            } else if (a == 60) {
+                System.out.println("The value of sec 60 = 2");
+            } else if (a == 90) {
+                System.out.println("The value of sec 90 = INFINITY");
+            } else {
+                System.out.println("Angle not suported");
+            }
 
-                } else if (t.equalsIgnoreCase("tan")) {
-                    if (a == 0) {
-                        System.out.println("The value of tan 0 = 0");
-                    } else if (a == 30) {
-                        System.out.println("The value of tan 30 = 1/√3");
-                    } else if (a == 45) {
-                        System.out.println("The value of tan 30 = 1");
-                    } else if (a == 60) {
-                        System.out.println("The value of tan 30 = √3");
-                    } else if (a == 90) {
-                        System.out.println("The value of tan 30 = " + (1 / 0));
-                    } else {
-                        System.out.println("Angle not suported");
-                    }
-                }
-                 else if (t.equalsIgnoreCase("cot")) {
-                    if (a == 0) {
-                        System.out.println("The value of cot 0 = "+(1/0));
-                    } else if (a == 30) {
-                        System.out.println("The value of cot 30 = √3");
-                    } else if (a == 45) {
-                        System.out.println("The value of cot 30 = 1");
-                    } else if (a == 60) {
-                        System.out.println("The value of tan 30 = 1/√3");
-                    } else if (a == 90) {
-                        System.out.println("The value of tan 30 = 0");
-                    } else {
-                        System.out.println("Angle not suported");
-                    }
-                }
-                 else if (t.equalsIgnoreCase("sec")) {
-                    if (a == 0) {
-                        System.out.println("The value of sec 0 = "+(1/0));
-                    } else if (a == 30) {
-                        System.out.println("The value of sec 30 = √3");
-                    } else if (a == 45) {
-                        System.out.println("The value of sec 45 = 1");
-                    } else if (a == 60) {
-                        System.out.println("The value of sec 60 = 1/√3");
-                    } else if (a == 90) {
-                        System.out.println("The value of sec 90 = 0");
-                    } else {
-                        System.out.println("Angle not suported");
-                    }
-                } else if (t.equalsIgnoreCase("cosec")) {
-                    if (a == 0) {
-                        System.out.println("The value of cosec 0 = "+(1/0));
-                    } else if (a == 30) {
-                        System.out.println("The value of cosec 30 = √3");
-                    } else if (a == 45) 
-                        System.out.println("The value of cosec 45 = 1");
-                    } else if (a == 60) {
-                        System.out.println("The value of cosec 60 = 1/√3");
-                    } else if (a == 90) {
-                        System.out.println("The value of cosec 90 = 0");
-                    } else {
-                        System.out.println("Angle not suported");
-                    }
-                }
-        
+        } else if (t.equalsIgnoreCase("tan")) {
+            if (a == 0) {
+                System.out.println("The value of tan 0 = 0");
+            } else if (a == 30) {
+                System.out.println("The value of tan 30 = 1/√3");
+            } else if (a == 45) {
+                System.out.println("The value of tan 45 = 1");
+            } else if (a == 60) {
+                System.out.println("The value of tan 60 = √3");
+            } else if (a == 90) {
+                System.out.println("The value of tan 90 = INFINTY");
+            } else {
+                System.out.println("Angle not suported");
+            }
+        } else if (t.equalsIgnoreCase("cot")) {
+            if (a == 0) {
+                System.out.println("The value of cot 0 = INFINITY");
+            } else if (a == 30) {
+                System.out.println("The value of cot 30 = √3");
+            } else if (a == 45) {
+                System.out.println("The value of cot 45 = 1");
+            } else if (a == 60) {
+                System.out.println("The value of cot 60 = 1/√3");
+            } else if (a == 90) {
+                System.out.println("The value of cot 90 = 0");
+            } else {
+                System.out.println("Angle not suported");
+            }
+        } else if (t.equalsIgnoreCase("cosec")) {
+            if (a == 0) {
+                System.out.println("The value of cosec 0 = INFINTY");
+            } else if (a == 30) {
+                System.out.println("The value of cosec 30 = 2");
+            } else if (a == 45) {
+                System.out.println("The value of cosec 45 = √2");
+            } else if (a == 60) {
+                System.out.println("The value of cosec 60 = 2/√3");
+            } else if (a == 90) {
+                System.out.println("The value of cosec 90 = 1");
+            } else {
+                System.out.println("Angle not suported");
+            }
+        } else {
+            System.out.println("Syntax error");
+        }
     }
-    public static void displayTrignometery()
-    {
-        System.out.println("Angles|\t 0 \t  30 \t  45 \t  60 \t   90");
-        System.out.println("sin   |\t 0 \t 1/2 \t 1/√2 \t √3/2 \t    1");
-        System.out.println("cos   |\t 1 \t √3/2 \t 1/√2 \t 1/2 \t    0");
-        System.out.println("tan   |\t 0 \t 1/√3 \t 1 \t √3 \tInfinity");
-        System.out.println("tan   |\t \t √3 \t 1 \t 1/√3 \t  0");
+
+    public static void calculation(double a, char op, double b) {
+        if (op == '+') {
+            System.out.println("Sum of " + a + " and " + b + "= " + (a + b));
+        } else if (op == '-') {
+            System.out.println("Differece of " + a + " and " + b + " = " + (a - b));
+        } else if (op == '*') {
+            System.out.println("Product of " + a + " and " + b + " = " + (a * b));
+        } else if (op == '/') {
+            System.out.println("Quotiont of " + a + " and " + b + "= " + (a / b));
+            System.out.println("Remainder of " + a + " and " + b + " = " + (a % b));
+        } else if (op == '%') {
+            System.out.println("Remainder of " + a + " and " + b + " = " + (a % b));
+        } else if (op == '^') {
+            System.out.println(a + " Raised to " + b + " = " + (Math.pow(a, b)));
+        } else if (op == 'S' || op == 's') {
+            System.out.println("Squareroot of " + a + " = √" + (Math.sqrt(a)));
+            System.out.println("Squareroot of " + b + " = √" + (Math.sqrt(b)));
+        } else if (op == 'C' || op == 'c') {
+            System.out.println("Cuberoot of " + a + " = ∛" + (Math.cbrt(a)));
+            System.out.println("Cuberoot of " + b + " = ∛" + (Math.cbrt(b)));
+        } else if (op == 'R' || op == 'r') {
+            System.out.println("Rounded off " + a + " = " + (Math.round(a)));
+            System.out.println("Cuberoot of " + b + " = " + (Math.round(b)));
+        } else {
+            System.out.println("Syntax error");
+        }
+
     }
 }
