@@ -161,6 +161,5 @@ public class CalculatorUsingStaticFunctions {
         } else {
             System.out.println("Syntax error");
         }
-
     }
 }
