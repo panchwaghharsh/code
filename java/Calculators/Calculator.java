@@ -119,8 +119,7 @@ public class Calculator {
 
                 System.out.println("");
 
-                System.out.println(
-                        "Enter a operator (+ , - , * , / , % , ^ , S for Squareroot , C for Cuberoot , R for Round off)");
+                System.out.println("Enter a operator (+ , - , * , / , % , ^ , S for Squareroot , C for Cuberoot , R for Round off)");
                 char op = in.next().charAt(0);
 
                 System.out.println("");
@@ -157,7 +156,7 @@ public class Calculator {
                 }
 
             } else {
-                System.out.println("INVALID OUTPUT:You can enter only Trignometery or calculation");
+                System.out.println("INVALID OUTPUT:You can enter only Tri or Cal");
             }
         } else {
             System.out.println("Password is INCORRECT");

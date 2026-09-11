@@ -10,6 +10,7 @@ public class CalculatorUsingStaticFunctions {
         String check = in.next();
 
         if (check.equalsIgnoreCase("Tri")) {
+            System.out.println("");
             System.out.println("Enter which trignometerical value you need(sin, cos, tan, cot, sec, cosec):");
             String t = in.next();
 
