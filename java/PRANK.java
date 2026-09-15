@@ -5,30 +5,41 @@ public class PRANK {
         System.out.println("Enter a password");
         String t = in.next();
 
-        if(t.equalsIgnoreCase("noob"))
+        if(t.equalsIgnoreCase("polybot"))
         {
-            System.out.println("Swaroop is noob");
-            System.out.println("Swaroop is noob");
-            System.out.println("Swaroop is noob");
-            System.out.println("Swaroop is noob");
-            System.out.println("Swaroop is noob");
-            System.out.println("Swaroop is noob");
-            System.out.println("Swaroop is noob");
-            System.out.println("Swaroop is noob");
-            System.out.println("Swaroop is noob");
-            System.out.println("Swaroop is noob");
-            System.out.println("Swaroop is noob");
-            System.out.println("Swaroop is noob");
-            System.out.println("Swaroop is noob");
-            System.out.println("Swaroop is noob");
-            System.out.println("Swaroop is noob");
-            System.out.println("Swaroop is noob");
-            System.out.println("Swaroop is noob");
-            System.out.println("Swaroop is noob");
-            System.out.println("Swaroop is noob");
-            System.out.println("Swaroop is noob");
-            System.out.println("Swaroop is noob");
-            System.out.println("Swaroop is noob");
+            System.out.println("Swaroop is poly bot");
+            System.out.println("Swaroop is poly bot");
+            System.out.println("Swaroop is poly bot");
+            System.out.println("Swaroop is poly bot");
+            System.out.println("Swaroop is poly bot");
+            System.out.println("Swaroop is poly bot");
+            System.out.println("Swaroop is poly bot");
+            System.out.println("Swaroop is poly bot");
+            System.out.println("Swaroop is poly bot");
+            System.out.println("Swaroop is poly bot");
+            System.out.println("Swaroop is poly bot");
+            System.out.println("Swaroop is poly bot");
+            System.out.println("Swaroop is poly bot");
+            System.out.println("Swaroop is poly bot");
+            System.out.println("Swaroop is poly bot");
+            System.out.println("Swaroop is poly bot");
+            System.out.println("Swaroop is poly bot");
+            System.out.println("Swaroop is poly bot");
+            System.out.println("Swaroop is poly bot");
+            System.out.println("Swaroop is poly bot");
+            System.out.println("Swaroop is poly bot");
+            System.out.println("Swaroop is poly bot");
+            System.out.println("Swaroop is poly bot");
+            System.out.println("Swaroop is poly bot");
+            System.out.println("Swaroop is poly bot");
+            System.out.println("Swaroop is poly bot");
+            System.out.println("Swaroop is poly bot");
+            System.out.println("Swaroop is poly bot");
+            System.out.println("Swaroop is poly bot");
+            System.out.println("Swaroop is poly bot");
+            System.out.println("Swaroop is poly bot");
+            
+
             
         }
         else{

@@ -3,7 +3,7 @@ import java.util.*;
 public class Geometery {
     public static void main(String[] args) {
         Scanner in = new Scanner(System.in);
-
+        
         System.out.println("Enter Trian to prove a Triangle,Enter Rect to prove Rectangle:");
         String check = in.next();
 
