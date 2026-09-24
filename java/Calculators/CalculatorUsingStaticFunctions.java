@@ -2,6 +2,7 @@
 import java.util.*;
 
 public class CalculatorUsingStaticFunctions {
+
     public static void main(String[] args) {
         Scanner in = new Scanner(System.in);
 
@@ -21,25 +22,41 @@ public class CalculatorUsingStaticFunctions {
 
             trignometery(t, a);
         } else if (check.equalsIgnoreCase("Cal")) {
-            System.out.println("Enter a number with decimal or without it;");
-            double a2 = in.nextDouble();
-
             System.out.println("");
 
-            System.out.println(
-                    "Enter a operator (+ , - , * , / , % , ^ , S for Squareroot , C for Cuberoot , R for Round off)");
+            System.out.println("Enter a operator (+ , - , * , / , % , ^ , S for Squareroot , C for Cuberoot , R for Round off)");
             char op = in.next().charAt(0);
 
             System.out.println("");
 
-            System.out.println("Enter a number with decimal or without it;");
-            double b2 = in.nextDouble();
+            double b2, a2;
+            b2 = 0.0;
+            a2 = 0.0;
+            if (op == 'S' || op == 's' || op == 'C' || op == 'c' || op == 'R' || op == 'r') {
+                System.out.println("Enter a number with decimal or without it;");
+                a2 = in.nextDouble();
 
+                System.out.println("");
+
+                calculation(a2, op, b2);
+            } else if (op == '+' || op == '-' || op == '*' || op == '/' || op == '%' || op == '^' || op == 'G' || op == 'g') {
+                System.out.println("Enter a number with decimal or without it;");
+                a2 = in.nextDouble();
+
+                System.out.println("");
+
+                System.out.println("Enter a number with decimal or without it;");
+                b2 = in.nextDouble();
+
+                System.out.println("");
+
+                calculation(a2, op, b2);
+            }
             System.out.println("");
 
             calculation(a2, op, b2);
         } else {
-            System.out.println("INVALID OUTPUT:You can enter only trignometery or calculation");
+            System.out.println("INVALID OUTPUT:You can enter only Tri or Cal");
         }
     }
 
@@ -151,14 +168,19 @@ public class CalculatorUsingStaticFunctions {
         } else if (op == '^') {
             System.out.println(a + " Raised to " + b + " = " + (Math.pow(a, b)));
         } else if (op == 'S' || op == 's') {
-            System.out.println("Squareroot of " + a + " = √" + (Math.sqrt(a)));
-            System.out.println("Squareroot of " + b + " = √" + (Math.sqrt(b)));
+            System.out.println("Squareroot of √" + a + " = " + (Math.sqrt(a)));
         } else if (op == 'C' || op == 'c') {
-            System.out.println("Cuberoot of " + a + " = ∛" + (Math.cbrt(a)));
-            System.out.println("Cuberoot of " + b + " = ∛" + (Math.cbrt(b)));
+            System.out.println("Cuberoot of ∛" + a + " = " + (Math.cbrt(a)));
         } else if (op == 'R' || op == 'r') {
             System.out.println("Rounded off " + a + " = " + (Math.round(a)));
-            System.out.println("Cuberoot of " + b + " = " + (Math.round(b)));
+        } else if (op == 'G' || op == 'g') {
+            if (a > b) {
+                System.out.println(a + " is greater than " + b);
+            } else if (b > a) {
+                System.out.println(b + " is greater than " + a);
+            } else {
+                System.out.println(a + " is equal to " + b);
+            }
         } else {
             System.out.println("Syntax error");
         }
